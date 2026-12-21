@@ -1,0 +1,14 @@
+# Copy this file to `.dev.vars` for local `npm run dev` testing.
+# For production deployment, set secrets securely via `wrangler secret put <NAME>`.
+
+# 1. Passcode required on the OAuth 2.1 browser consent page (e.g. when connecting Muse / Claude / ChatGPT)
+OWNER_PASSCODE=change-me-to-a-strong-passcode
+
+# 2. HMAC-SHA256 signing secret for OAuth tokens and client registrations (use >= 32 random chars: `openssl rand -hex 32`)
+TOKEN_SECRET=change-me-to-a-32-plus-char-random-secret-key
+
+# 3. (Optional) Static personal Bearer API key for direct clients (Cursor / Claude Code / curl)
+PERSONAL_API_KEY=change-me-to-a-personal-api-key
+
+# 4. (Optional) Seed fallback commute profiles JSON (normally managed in Cloud KV via `save_commute_profile`)
+COMMUTE_PROFILES_JSON={"to_work":{"label":"出門上班","stop_code":"M1/13","routes":["25","3"],"direction":0,"preferred_route":"25","notes":"關閘總站往市區"},"to_home":{"label":"下班回家","stop_code":"M172/14","routes":["25"],"direction":0,"preferred_route":"25","notes":"亞馬喇前地出發"}}

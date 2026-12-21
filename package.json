@@ -1,0 +1,35 @@
+{
+  "name": "macau-commute-mcp",
+  "version": "2.6.1",
+  "license": "MIT",
+  "type": "module",
+  "description": "Self-hosted Macau public transit & commute MCP server (DSAT live buses, 600-stop GPS multi-exit router, Macau LRT, SMG weather & P80 trip calibration) on Cloudflare Workers with OAuth 2.1",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "macau",
+    "transit",
+    "dsat",
+    "cloudflare-workers",
+    "oauth2",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --keep-vars",
+    "build:index": "node scripts/build-macau-index.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250601.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0",
+    "wrangler": "^4.20.0"
+  }
+}
