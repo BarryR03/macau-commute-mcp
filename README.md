@@ -125,3 +125,12 @@ npm run dev
 ## ⚠️ Disclaimer
 
 This is an independent, unofficial open-source project for personal self-hosting and educational purposes. Live transit and weather data are fetched politely with caching from public endpoints of the **Macao Transport Bureau (DSAT)**, **Macao Meteorological and Geophysical Bureau (SMG)**, and **Open-Meteo**. Please respect upstream rate limits and avoid exposing a single instance as a high-traffic public proxy.
+
+---
+
+## 📄 License
+
+Copyright (c) 2026 **BarryR03**.
+
+Licensed under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](./LICENSE)**.
+If you modify this project and deploy it as a network service (including commercial or hosted MCP servers), you must preserve the original copyright/attribution notices and make your complete corresponding source code publicly available under AGPL-3.0.

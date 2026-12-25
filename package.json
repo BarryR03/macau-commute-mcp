@@ -1,7 +1,7 @@
 {
   "name": "macau-commute-mcp",
   "version": "2.6.1",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "description": "Self-hosted Macau public transit & commute MCP server (DSAT live buses, 600-stop GPS multi-exit router, Macau LRT, SMG weather & P80 trip calibration) on Cloudflare Workers with OAuth 2.1",
   "keywords": [
